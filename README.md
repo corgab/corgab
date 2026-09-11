@@ -10,7 +10,7 @@
 
 ### `> whoami`
 
-Italian full-stack developer. I build things on the web and sometimes they even work on the first try.
+Italian developer. I build things on the web and sometimes they even work on the first try.
 
 I write **Laravel** by day, study **Go** by night, and every now and then I convince myself that learning a new language is a good idea *(spoiler: it is)*.
 
